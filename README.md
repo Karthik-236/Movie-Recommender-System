@@ -1,3 +1,4 @@
+ HEAD
 ## ML R&D Portfolio Project
 
 An end-to-end, portfolio-ready machine learning project suitable for internship and R&D opportunities. It includes:
@@ -79,3 +80,7 @@ uvicorn server.app:app --app-dir src --reload --host 127.0.0.1 --port 8000
 - All randomness is controlled via seeds for reproducibility where applicable.
 
 
+=======
+# Movie-Recommender-System
+Content-Based Movie Recommendation System using Python, Pandas, and Scikit-learn. Utilizes cosine similarity on movie metadata to suggest similar movies. Features data preprocessing, feature engineering, and personalized recommendations for improved user experience.
+>>>>>>> 7608af8d1ab2bd773348fa7ea07e4c0e0855c0f8
