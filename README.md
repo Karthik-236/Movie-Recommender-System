@@ -42,6 +42,14 @@ python scripts/evaluate.py --model-path artifacts/rf_default/model.joblib
 python scripts/predict.py --model-path artifacts/rf_default/model.joblib --input-csv path/to/samples.csv --output-csv predictions.csv
 ```
 
+### Run the API and Frontend
+1. Ensure a trained model exists at `artifacts/rf_default/model.joblib` (train step above).
+2. Start API:
+```bash
+uvicorn server.app:app --app-dir src --reload --host 127.0.0.1 --port 8000
+```
+3. Open `web/index.html` in your browser (double-click) and click Predict. It will call `http://127.0.0.1:8000/predict`.
+
 ### Project Structure
 ```
 .
